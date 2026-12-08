@@ -1,0 +1,572 @@
+[
+ {
+  "id": "loginOk",
+  "pass": true,
+  "ms": 1333
+ },
+ {
+  "id": "loginWrongPassword",
+  "pass": true,
+  "ms": 1328
+ },
+ {
+  "id": "loginUnknown",
+  "pass": true,
+  "ms": 1327
+ },
+ {
+  "id": "loginLocked",
+  "pass": true,
+  "ms": 1493
+ },
+ {
+  "id": "loginRateLimit",
+  "pass": true,
+  "ms": 2673
+ },
+ {
+  "id": "logout",
+  "pass": true,
+  "ms": 1342
+ },
+ {
+  "id": "passwordOk",
+  "pass": true,
+  "ms": 1300
+ },
+ {
+  "id": "passwordShort",
+  "pass": true,
+  "ms": 1156
+ },
+ {
+  "id": "passwordSame",
+  "pass": true,
+  "ms": 1086
+ },
+ {
+  "id": "passwordWrong",
+  "pass": true,
+  "ms": 1256
+ },
+ {
+  "id": "notifyPrecheck",
+  "pass": true,
+  "ms": 1285
+ },
+ {
+  "id": "notifyRead",
+  "pass": true,
+  "ms": 882
+ },
+ {
+  "id": "createOk",
+  "pass": true,
+  "ms": 911
+ },
+ {
+  "id": "createInactive",
+  "pass": true,
+  "ms": 1079
+ },
+ {
+  "id": "personalOk",
+  "pass": true,
+  "ms": 995
+ },
+ {
+  "id": "personalCccd",
+  "pass": true,
+  "ms": 998
+ },
+ {
+  "id": "personalDates",
+  "pass": true,
+  "ms": 1089
+ },
+ {
+  "id": "personalEmail",
+  "pass": true,
+  "ms": 985
+ },
+ {
+  "id": "personalVersion",
+  "pass": true,
+  "ms": 869
+ },
+ {
+  "id": "loanOk",
+  "pass": true,
+  "ms": 1057
+ },
+ {
+  "id": "loanZero",
+  "pass": true,
+  "ms": 1045
+ },
+ {
+  "id": "loanMonths",
+  "pass": true,
+  "ms": 1027
+ },
+ {
+  "id": "loanOverPrice",
+  "pass": true,
+  "ms": 1014
+ },
+ {
+  "id": "financeOk",
+  "pass": true,
+  "ms": 1086
+ },
+ {
+  "id": "financeNegative",
+  "pass": true,
+  "ms": 1070
+ },
+ {
+  "id": "financeChecklist",
+  "pass": true,
+  "ms": 1175
+ },
+ {
+  "id": "propertyOk",
+  "pass": true,
+  "ms": 1139
+ },
+ {
+  "id": "propertyArea",
+  "pass": true,
+  "ms": 1164
+ },
+ {
+  "id": "propertyWrongType",
+  "pass": true,
+  "ms": 1055
+ },
+ {
+  "id": "propertyPaid",
+  "pass": true,
+  "ms": 1196
+ },
+ {
+  "id": "docOk",
+  "pass": true,
+  "ms": 1163
+ },
+ {
+  "id": "docReplace",
+  "pass": true,
+  "ms": 1266
+ },
+ {
+  "id": "docFake",
+  "pass": true,
+  "ms": 1247
+ },
+ {
+  "id": "docLarge",
+  "pass": true,
+  "ms": 1265
+ },
+ {
+  "id": "docNotInList",
+  "pass": true,
+  "ms": 1245
+ },
+ {
+  "id": "submitMissing",
+  "pass": true,
+  "ms": 1121
+ },
+ {
+  "id": "submitPassed",
+  "pass": true,
+  "ms": 1311
+ },
+ {
+  "id": "submitFailed",
+  "pass": true,
+  "ms": 1271
+ },
+ {
+  "id": "submitIncomplete",
+  "pass": true,
+  "ms": 1226
+ },
+ {
+  "id": "precheckMath",
+  "pass": true,
+  "ms": 1273
+ },
+ {
+  "id": "precheckContinue",
+  "pass": true,
+  "ms": 1247
+ },
+ {
+  "id": "precheckRevise",
+  "pass": true,
+  "ms": 1144
+ },
+ {
+  "id": "precheckContinueFailed",
+  "pass": true,
+  "ms": 1308
+ },
+ {
+  "id": "resubmitOk",
+  "pass": true,
+  "ms": 1355
+ },
+ {
+  "id": "resubmitUnchanged",
+  "pass": true,
+  "ms": 1321
+ },
+ {
+  "id": "resubmitOther",
+  "pass": true,
+  "ms": 1272
+ },
+ {
+  "id": "trackOwn",
+  "pass": true,
+  "ms": 1220
+ },
+ {
+  "id": "trackOther",
+  "pass": true,
+  "ms": 907
+ },
+ {
+  "id": "trackHistory",
+  "pass": true,
+  "ms": 1015
+ },
+ {
+  "id": "reportPdf",
+  "pass": true,
+  "ms": 1669
+ },
+ {
+  "id": "reportMissing",
+  "pass": true,
+  "ms": 1418
+ },
+ {
+  "id": "supportOk",
+  "pass": true,
+  "ms": 1130
+ },
+ {
+  "id": "supportRouted",
+  "pass": true,
+  "ms": 1419
+ },
+ {
+  "id": "supportEmpty",
+  "pass": true,
+  "ms": 1230
+ },
+ {
+  "id": "supportOtherApp",
+  "pass": true,
+  "ms": 996
+ },
+ {
+  "id": "claimOk",
+  "pass": true,
+  "ms": 1166
+ },
+ {
+  "id": "claimTaken",
+  "pass": true,
+  "ms": 1628
+ },
+ {
+  "id": "claimOtherDetail",
+  "pass": true,
+  "ms": 1547
+ },
+ {
+  "id": "reviewDocsOk",
+  "pass": true,
+  "ms": 1347
+ },
+ {
+  "id": "reviewDocsMissing",
+  "pass": true,
+  "ms": 1249
+ },
+ {
+  "id": "reviewDocsFailedEligible",
+  "pass": true,
+  "ms": 1071
+ },
+ {
+  "id": "areaNoteMissing",
+  "pass": true,
+  "ms": 1285
+ },
+ {
+  "id": "appraisedLtv",
+  "pass": true,
+  "ms": 1282
+ },
+ {
+  "id": "appraisedZero",
+  "pass": true,
+  "ms": 1289
+ },
+ {
+  "id": "financeAreaOk",
+  "pass": true,
+  "ms": 1320
+ },
+ {
+  "id": "staffEditDenied",
+  "pass": true,
+  "ms": 1361
+ },
+ {
+  "id": "outcomeNoReason",
+  "pass": true,
+  "ms": 1348
+ },
+ {
+  "id": "finalizeIncomplete",
+  "pass": true,
+  "ms": 1428
+ },
+ {
+  "id": "finalizeOk",
+  "pass": true,
+  "ms": 1450
+ },
+ {
+  "id": "finalizeOpenSupplement",
+  "pass": true,
+  "ms": 1283
+ },
+ {
+  "id": "supplementOk",
+  "pass": true,
+  "ms": 1357
+ },
+ {
+  "id": "supplementEmpty",
+  "pass": true,
+  "ms": 1363
+ },
+ {
+  "id": "supplementDue",
+  "pass": true,
+  "ms": 1366
+ },
+ {
+  "id": "supplementAccept",
+  "pass": true,
+  "ms": 1411
+ },
+ {
+  "id": "publishOk",
+  "pass": true,
+  "ms": 1298
+ },
+ {
+  "id": "publishTwice",
+  "pass": true,
+  "ms": 1409
+ },
+ {
+  "id": "publishNotConfirmed",
+  "pass": true,
+  "ms": 1231
+ },
+ {
+  "id": "publishOther",
+  "pass": true,
+  "ms": 1286
+ },
+ {
+  "id": "ticketClaim",
+  "pass": true,
+  "ms": 1256
+ },
+ {
+  "id": "ticketInternal",
+  "pass": true,
+  "ms": 939
+ },
+ {
+  "id": "ticketWaitEarly",
+  "pass": true,
+  "ms": 987
+ },
+ {
+  "id": "ticketResolve",
+  "pass": true,
+  "ms": 1369
+ },
+ {
+  "id": "ticketReopen",
+  "pass": true,
+  "ms": 1269
+ },
+ {
+  "id": "forwardOk",
+  "pass": true,
+  "ms": 1365
+ },
+ {
+  "id": "forwardBusiness",
+  "pass": true,
+  "ms": 1361
+ },
+ {
+  "id": "forwardTwice",
+  "pass": true,
+  "ms": 1060
+ },
+ {
+  "id": "userCreateOk",
+  "pass": true,
+  "ms": 955
+ },
+ {
+  "id": "userCreateDup",
+  "pass": true,
+  "ms": 1113
+ },
+ {
+  "id": "userCreateShort",
+  "pass": true,
+  "ms": 1063
+ },
+ {
+  "id": "userSelfRole",
+  "pass": true,
+  "ms": 1113
+ },
+ {
+  "id": "userBusyRole",
+  "pass": true,
+  "ms": 1394
+ },
+ {
+  "id": "userLock",
+  "pass": true,
+  "ms": 1146
+ },
+ {
+  "id": "userLockSelf",
+  "pass": true,
+  "ms": 1249
+ },
+ {
+  "id": "permRoleRevoke",
+  "pass": true,
+  "ms": 1549
+ },
+ {
+  "id": "permAccountRevoke",
+  "pass": true,
+  "ms": 1696
+ },
+ {
+  "id": "permAccountInvalid",
+  "pass": true,
+  "ms": 973
+ },
+ {
+  "id": "auditCreateUser",
+  "pass": true,
+  "ms": 1028
+ },
+ {
+  "id": "auditLoginFailed",
+  "pass": true,
+  "ms": 1127
+ },
+ {
+  "id": "auditByAccount",
+  "pass": true,
+  "ms": 1246
+ },
+ {
+  "id": "loanTypeOff",
+  "pass": true,
+  "ms": 1082
+ },
+ {
+  "id": "loanTypeLast",
+  "pass": true,
+  "ms": 912
+ },
+ {
+  "id": "checklistAdd",
+  "pass": true,
+  "ms": 1246
+ },
+ {
+  "id": "checklistBadCode",
+  "pass": true,
+  "ms": 1181
+ },
+ {
+  "id": "checklistDup",
+  "pass": true,
+  "ms": 1066
+ },
+ {
+  "id": "criteriaSave",
+  "pass": true,
+  "ms": 1356
+ },
+ {
+  "id": "criteriaRange",
+  "pass": true,
+  "ms": 1114
+ },
+ {
+  "id": "criteriaDsr",
+  "pass": true,
+  "ms": 1113
+ },
+ {
+  "id": "adminMasked",
+  "pass": true,
+  "ms": 1403
+ },
+ {
+  "id": "adminReadonly",
+  "pass": true,
+  "ms": 1286
+ },
+ {
+  "id": "adminNoDocument",
+  "pass": true,
+  "ms": 1355
+ },
+ {
+  "id": "dashboardCounts",
+  "pass": true,
+  "ms": 2190
+ },
+ {
+  "id": "dashboardDenied",
+  "pass": true,
+  "ms": 1180
+ },
+ {
+  "id": "forwardRespond",
+  "pass": true,
+  "ms": 1146
+ },
+ {
+  "id": "forwardCancelled",
+  "pass": true,
+  "ms": 882
+ }
+]

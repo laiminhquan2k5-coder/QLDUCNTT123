@@ -1,0 +1,493 @@
+[
+ {
+  "name": "login",
+  "account": "login"
+ },
+ {
+  "name": "profile",
+  "account": "customer01",
+  "route": "profile"
+ },
+ {
+  "name": "notifications",
+  "account": "customer01",
+  "route": "notifications"
+ },
+ {
+  "name": "c_home",
+  "account": "customer01"
+ },
+ {
+  "name": "c_new",
+  "account": "customer01",
+  "route": "new"
+ },
+ {
+  "name": "c_personal",
+  "accounts": [
+   "customer01",
+   "customer02",
+   "customer03",
+   "customer04",
+   "customer05",
+   "customer06"
+  ],
+  "route": "APP/personal",
+  "statuses": [
+   "DRAFT",
+   "VALIDATION_REQUIRED"
+  ],
+  "height": 1050
+ },
+ {
+  "name": "c_loan",
+  "accounts": [
+   "customer01",
+   "customer02",
+   "customer03",
+   "customer04",
+   "customer05",
+   "customer06"
+  ],
+  "route": "APP/loan",
+  "statuses": [
+   "DRAFT",
+   "VALIDATION_REQUIRED"
+  ]
+ },
+ {
+  "name": "c_finance",
+  "accounts": [
+   "customer01",
+   "customer02",
+   "customer03",
+   "customer04",
+   "customer05",
+   "customer06"
+  ],
+  "route": "APP/finance",
+  "statuses": [
+   "DRAFT",
+   "VALIDATION_REQUIRED"
+  ],
+  "height": 960
+ },
+ {
+  "name": "c_property",
+  "accounts": [
+   "customer01",
+   "customer02",
+   "customer03",
+   "customer04",
+   "customer05",
+   "customer06"
+  ],
+  "route": "APP/property",
+  "statuses": [
+   "DRAFT",
+   "VALIDATION_REQUIRED"
+  ],
+  "height": 1000
+ },
+ {
+  "name": "c_documents",
+  "accounts": [
+   "customer01",
+   "customer02",
+   "customer03",
+   "customer04",
+   "customer05",
+   "customer06"
+  ],
+  "route": "APP/documents",
+  "statuses": [
+   "DRAFT",
+   "VALIDATION_REQUIRED"
+  ],
+  "height": 1100
+ },
+ {
+  "name": "c_overview",
+  "accounts": [
+   "customer01",
+   "customer02",
+   "customer03",
+   "customer04",
+   "customer05",
+   "customer06"
+  ],
+  "route": "APP/overview",
+  "statuses": [
+   "DRAFT",
+   "VALIDATION_REQUIRED"
+  ],
+  "click": [
+   "button[data-action=validate]"
+  ],
+  "waitFor": "Hồ sơ cần hoàn thiện",
+  "height": 1000,
+  "shot": "main"
+ },
+ {
+  "name": "c_passed",
+  "accounts": [
+   "customer01",
+   "customer02",
+   "customer03",
+   "customer04",
+   "customer05",
+   "customer06"
+  ],
+  "route": "APP/overview",
+  "statuses": [
+   "PRECHECK_PASSED"
+  ],
+  "height": 1100
+ },
+ {
+  "name": "c_failed",
+  "accounts": [
+   "customer01",
+   "customer02",
+   "customer03",
+   "customer04",
+   "customer05",
+   "customer06"
+  ],
+  "route": "APP/precheck",
+  "statuses": [
+   "PRECHECK_FAILED"
+  ],
+  "height": 1250
+ },
+ {
+  "name": "c_supplement",
+  "accounts": [
+   "customer01",
+   "customer02",
+   "customer03",
+   "customer04",
+   "customer05",
+   "customer06"
+  ],
+  "route": "APP/overview",
+  "statuses": [
+   "SUPPLEMENT_REQUIRED"
+  ],
+  "height": 1000
+ },
+ {
+  "name": "c_list",
+  "account": "customer01",
+  "route": "applications"
+ },
+ {
+  "name": "c_history",
+  "accounts": [
+   "customer01",
+   "customer02",
+   "customer03",
+   "customer04",
+   "customer05",
+   "customer06"
+  ],
+  "route": "APP/history",
+  "statuses": [
+   "COMPLETED"
+  ]
+ },
+ {
+  "name": "c_report",
+  "accounts": [
+   "customer01",
+   "customer02",
+   "customer03",
+   "customer04",
+   "customer05",
+   "customer06"
+  ],
+  "route": "APP/report",
+  "statuses": [
+   "COMPLETED"
+  ],
+  "waitFor": "Hướng dẫn bước tiếp theo",
+  "height": 1000
+ },
+ {
+  "name": "c_support_list",
+  "account": "customer01",
+  "route": "support"
+ },
+ {
+  "name": "c_support_new",
+  "account": "customer01",
+  "route": "support/new"
+ },
+ {
+  "name": "c_support_detail",
+  "account": "customer01",
+  "route": "support",
+  "click": [
+   "td a[href^=\"#/support/\"]"
+  ],
+  "height": 1100,
+  "shot": "main"
+ },
+ {
+  "name": "n_home",
+  "account": "appraisal01",
+  "height": 1000
+ },
+ {
+  "name": "n_queue",
+  "account": "appraisal01",
+  "route": "applications?status=PENDING_REVIEW"
+ },
+ {
+  "name": "n_detail",
+  "accounts": [
+   "appraisal01",
+   "appraisal02",
+   "appraisal03"
+  ],
+  "route": "APP/overview",
+  "statuses": [
+   "UNDER_REVIEW"
+  ],
+  "height": 1000
+ },
+ {
+  "name": "n_review_docs",
+  "accounts": [
+   "appraisal01",
+   "appraisal02",
+   "appraisal03"
+  ],
+  "route": "APP/review",
+  "statuses": [
+   "UNDER_REVIEW"
+  ],
+  "shot": ".review-step >> nth=0"
+ },
+ {
+  "name": "n_review_areas",
+  "accounts": [
+   "appraisal01",
+   "appraisal02",
+   "appraisal03"
+  ],
+  "route": "APP/review",
+  "statuses": [
+   "UNDER_REVIEW"
+  ],
+  "shot": ".review-step >> nth=1"
+ },
+ {
+  "name": "n_review_value",
+  "accounts": [
+   "appraisal01",
+   "appraisal02",
+   "appraisal03"
+  ],
+  "route": "APP/review",
+  "statuses": [
+   "UNDER_REVIEW"
+  ],
+  "shot": ".review-step >> nth=2"
+ },
+ {
+  "name": "n_review_outcome",
+  "accounts": [
+   "appraisal01",
+   "appraisal02",
+   "appraisal03"
+  ],
+  "route": "APP/review",
+  "statuses": [
+   "UNDER_REVIEW"
+  ],
+  "shot": ".review-step >> nth=3"
+ },
+ {
+  "name": "n_precheck",
+  "accounts": [
+   "appraisal01",
+   "appraisal02",
+   "appraisal03"
+  ],
+  "route": "APP/precheck",
+  "statuses": [
+   "UNDER_REVIEW"
+  ],
+  "height": 1150
+ },
+ {
+  "name": "n_supplement",
+  "accounts": [
+   "appraisal01",
+   "appraisal02",
+   "appraisal03"
+  ],
+  "route": "APP/review",
+  "statuses": [
+   "UNDER_REVIEW"
+  ],
+  "shot": "section.panel:has(#supplement-form)"
+ },
+ {
+  "name": "n_publish",
+  "accounts": [
+   "appraisal01",
+   "appraisal02",
+   "appraisal03"
+  ],
+  "route": "APP/overview",
+  "statuses": [
+   "PENDING_REPORT"
+  ],
+  "height": 1000
+ },
+ {
+  "name": "n_support_list",
+  "account": "appraisal01",
+  "route": "support"
+ },
+ {
+  "name": "n_support_detail",
+  "accounts": [
+   "appraisal01",
+   "appraisal02",
+   "appraisal03"
+  ],
+  "route": "support?status=mine",
+  "click": [
+   "td a[href^=\"#/support/\"]"
+  ],
+  "height": 1300,
+  "shot": "main",
+  "hide": [
+   "section.panel:has(#forward-form)"
+  ]
+ },
+ {
+  "name": "n_forward",
+  "accounts": [
+   "appraisal01",
+   "appraisal02",
+   "appraisal03"
+  ],
+  "route": "support?status=mine",
+  "click": [
+   "td a[href^=\"#/support/\"]"
+  ],
+  "height": 1300,
+  "shot": "section.panel:has(#forward-form)"
+ },
+ {
+  "name": "a_home",
+  "account": "admin01",
+  "height": 1000
+ },
+ {
+  "name": "a_users",
+  "account": "admin01",
+  "route": "users"
+ },
+ {
+  "name": "a_user_create",
+  "account": "admin01",
+  "route": "users",
+  "click": [
+   "#open-user"
+  ],
+  "shot": "#user-dialog"
+ },
+ {
+  "name": "a_user_edit",
+  "account": "admin01",
+  "route": "users",
+  "click": [
+   "tr:has-text(\"appraisal02\") button[data-edit-user]"
+  ],
+  "shot": "#edit-dialog"
+ },
+ {
+  "name": "a_permissions",
+  "account": "admin01",
+  "route": "permissions",
+  "height": 1100
+ },
+ {
+  "name": "a_access",
+  "account": "admin01",
+  "route": "users",
+  "click": [
+   "tr:has-text(\"appraisal02\") button:has-text(\"Quyền\")"
+  ],
+  "shot": "#access-dialog"
+ },
+ {
+  "name": "a_audit",
+  "account": "admin01",
+  "route": "audit",
+  "fill": [
+   [
+    "input[name=q]",
+    "HLC"
+   ]
+  ]
+ },
+ {
+  "name": "a_loantypes",
+  "account": "admin01",
+  "route": "loan-types"
+ },
+ {
+  "name": "a_loantype_edit",
+  "account": "admin01",
+  "route": "loan-types",
+  "click": [
+   "button[data-edit]"
+  ],
+  "shot": "#type-dialog"
+ },
+ {
+  "name": "a_checklist",
+  "account": "admin01",
+  "route": "checklist"
+ },
+ {
+  "name": "a_checklist_add",
+  "account": "admin01",
+  "route": "checklist",
+  "click": [
+   "#add-item"
+  ],
+  "shot": "#item-dialog"
+ },
+ {
+  "name": "a_criteria",
+  "account": "admin01",
+  "route": "criteria",
+  "height": 980
+ },
+ {
+  "name": "a_apps",
+  "account": "admin01",
+  "route": "applications"
+ },
+ {
+  "name": "a_app_detail",
+  "account": "admin01",
+  "route": "APP/personal",
+  "statuses": [
+   "COMPLETED"
+  ],
+  "height": 1000
+ },
+ {
+  "name": "a_forwarded",
+  "account": "admin01",
+  "route": "forwarded"
+ }
+]
